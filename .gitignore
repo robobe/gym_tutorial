@@ -1,0 +1,8 @@
+src/myproject.egg-info/dependency_links.txt
+src/myproject.egg-info/PKG-INFO
+src/myproject.egg-info/SOURCES.txt
+src/myproject.egg-info/top_level.txt
+.devcontainer/features/none_root_user/devcontainer-feature.json
+.devcontainer/features/none_root_user/install.sh
+.devcontainer/features/python_env/devcontainer-feature.json
+.devcontainer/features/python_env/install.sh
